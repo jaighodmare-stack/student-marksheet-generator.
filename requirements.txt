@@ -1,0 +1,6 @@
+# Smart Marksheet Generator has NO Python dependencies.
+# It is a static web app (HTML, CSS, JavaScript) that runs in your browser.
+#
+# Python is optional and is only used by start-server.bat, which runs
+# Python's built-in web server:  python -m http.server 8000
+# That needs nothing beyond a standard Python 3 installation.

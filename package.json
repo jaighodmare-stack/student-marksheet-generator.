@@ -1,0 +1,13 @@
+{
+  "name": "smart-marksheet-generator",
+  "version": "1.0.0",
+  "description": "Offline browser app for managing students, entering marks, calculating results and downloading PDF marksheets.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx http-server . -p 8000 -c-1"
+  },
+  "dependencies": {
+    "jspdf": "2.5.1"
+  }
+}
